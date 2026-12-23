@@ -1,6 +1,6 @@
 import { ReactNode, useState, useEffect, useRef } from 'react';
 import { 
-  DatabaseZap, ShieldCheck, ArrowUp, ArrowRight, ArrowLeft, LogOut, User,
+  ShieldCheck, ArrowUp, ArrowRight, ArrowLeft, LogOut, User,
   Menu, Lock, CheckCircle2
 } from 'lucide-react';
 import TourGuide, { TourTriggerButton } from './TourGuide';
@@ -163,7 +163,20 @@ export default function Layout({ children, active, onNav, hasProject, onLogout, 
     <div className="appShell topNavShell">
       <header className="globalHeader">
         <div className="headerBrand" style={{ display: 'flex', alignItems: 'center' }}>
-          <DatabaseZap size={24}/>
+          <img
+            src="/vtab-logo.png"
+            alt="Company Logo"
+            style={{
+              width: 34,
+              height: 34,
+              objectFit: 'contain',
+              background: 'rgba(255, 255, 255, 0.96)',
+              padding: 4,
+              borderRadius: 10,
+              boxShadow: '0 2px 10px rgba(0, 0, 0, 0.2)',
+              flexShrink: 0,
+            }}
+          />
           <div>
             <b>TABLEAU2PBI</b>
             <span>Migration Workbench</span>

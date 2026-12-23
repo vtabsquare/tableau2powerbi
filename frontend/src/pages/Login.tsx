@@ -1,5 +1,5 @@
 import { FormEvent, useState } from 'react';
-import { DatabaseZap, LockKeyhole, ShieldCheck, Mail, KeyRound, UserPlus, ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { LockKeyhole, ShieldCheck, Mail, KeyRound, UserPlus, ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { login, registerRequest, verifyOtp, createPassword } from '../services/api';
 
 type AuthMode = 'SIGN_IN' | 'REGISTER_EMAIL' | 'VERIFY_OTP' | 'CREATE_PASSWORD';
@@ -119,7 +119,20 @@ export default function Login({ onAuthenticated }: { onAuthenticated: () => void
     <div className="loginShell">
       <div className="loginBrandPanel">
         <div className="loginBrand">
-          <DatabaseZap size={38} />
+          <img
+            src="/vtab-logo.png"
+            alt="Company Logo"
+            style={{
+              width: 48,
+              height: 48,
+              objectFit: 'contain',
+              background: 'rgba(255, 255, 255, 0.96)',
+              padding: 5,
+              borderRadius: 12,
+              boxShadow: '0 4px 14px rgba(0, 0, 0, 0.22)',
+              flexShrink: 0,
+            }}
+          />
           <div>
             <b>TABLEAU2PBI</b>
             <span>Enterprise Migration Workbench</span>
